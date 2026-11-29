@@ -32,7 +32,7 @@ const Faq = () => {
   ]
 
   return (
-    <section className='bg-faqbg py-45 overflow-x-hidden px-37.5'>
+    <section className='bg-faqbg py-6 xl:py-45 overflow-x-hidden sm:px-5 xl:px-37.5'>
       <Title
         text={`Frequently asked question`}
         className={`text-center`}
@@ -40,7 +40,7 @@ const Faq = () => {
 
       <P
         text={`Everything you need to know before starting your branding, website, and digital experience journey with us.`}
-        className={`text-center w-602 mx-auto mt-4 mb-45`}
+        className={`text-center xl:w-602 xl:mx-auto px-3.5 xl:px-0 mt-2 xl:mt-4 mb-5 xl:mb-45`}
       />
 
       <Container>
