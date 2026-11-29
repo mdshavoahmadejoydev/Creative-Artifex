@@ -58,19 +58,18 @@ const Portfolio = () => {
   ];
 
   return (
-    <section className="bg-deep-blue py-55 overflow-x-hidden">
+    <section className="bg-deep-blue py-4 xl:py-55 overflow-x-hidden">
       <Title
         text={`Our Portfolio Projects`}
         className={`text-white text-center`}
       />
-      ;
       <P
         text={`Explore our portfolio to see the results of our creative thinking and design expertise. We help brands transform ideas into engaging digital experiences that drive growth and connection.`}
-        className={`w-835 text-white/70 mx-auto text-center mb-55`}
+        className={`w-screen xl:w-835 text-white/70 px-3.5 xl:px-0 xl:mx-auto text-center mt-2 xl:mt-6 mb-5 xl:mb-55`}
       />
       {/* protfolio img template */}
       <Flex
-        className={`w-max portfolio1 justify-start flex-nowrap gap-x-6 overflow-x-hidden animation-portfolio-scroll hover:[animation-play-state:paused]`}
+        className={`w-max portfolio1 justify-start flex-nowrap gap-x-0.5 xl:gap-x-6 overflow-x-hidden animation-portfolio-scroll hover:[animation-play-state:paused]`}
       >
         {portfolioImg.map((item) => {
           return <ProtfolioBox src={item} alt={`portfolio`} />;
@@ -81,7 +80,7 @@ const Portfolio = () => {
       </Flex>
       {/* second protfolio */}
       <Flex
-        className={`w-max portfolio1 justify-end flex-nowrap gap-x-6 overflow-x-hidden my-8 animation-portfolio2-scroll hover:[animation-play-state:paused]`}
+        className={`w-max portfolio1 justify-end flex-nowrap gap-x-0.5 xl:gap-x-6 overflow-x-hidden my-2 xl:my-8 animation-portfolio2-scroll hover:[animation-play-state:paused]`}
       >
         {portfolioImg.map((item) => {
           return <ProtfolioBox src={item} alt={`portfolio`} />;
@@ -92,7 +91,7 @@ const Portfolio = () => {
       </Flex>
       {/* Third protfolio */}
       <Flex
-        className={`w-max portfolio justify-start flex-nowrap gap-x-6 overflow-x-hidden -ml-38 animation-portfolio-scroll hover:[animation-play-state:paused]`}
+        className={`w-max portfolio justify-start flex-nowrap gap-x-0.5 xl:gap-x-6 overflow-x-hidden -ml-38 animation-portfolio-scroll hover:[animation-play-state:paused]`}
       >
         {[
           ...portfolioImg.slice(Math.floor(portfolioImg.length / 2)),
@@ -119,7 +118,7 @@ const Portfolio = () => {
           onClick={() => navigate("/reviews") }
           text={`Learn More`}
           hover={true}
-          className={`bg-gray-white text-deep-blue! mt-60`}
+          className={`bg-gray-white text-deep-blue! mt-4 xl:mt-60`}
         />
       </Flex>
     </section>
