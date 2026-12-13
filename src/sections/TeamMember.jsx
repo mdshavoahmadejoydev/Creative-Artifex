@@ -12,32 +12,75 @@ const TeamMember = () => {
 
   let navigate = useNavigate();
 
+  let teamsArr = [
+    {
+      img: ceoImg,
+      name: "MD S Joy",
+      prof: "Founder & CEO",
+      ProfTop: "Founder & CEO",
+    },
+    {
+      img: ceoImg,
+      name: "MD S Joy",
+      prof: "Founder & CEO",
+      ProfTop: "Founder & CEO",
+    },
+    {
+      img: ceoImg,
+      name: "MD S Joy",
+      prof: "Founder & CEO",
+      ProfTop: "Founder & CEO",
+    },
+    {
+      img: ceoImg,
+      name: "MD S Joy",
+      prof: "Founder & CEO",
+      ProfTop: "Founder & CEO",
+    },
+    {
+      img: ceoImg,
+      name: "MD S Joy",
+      prof: "Founder & CEO",
+      ProfTop: "Founder & CEO",
+    },
+    {
+      img: ceoImg,
+      name: "MD S Joy",
+      prof: "Founder & CEO",
+      ProfTop: "Founder & CEO",
+    },
+    {
+      img: ceoImg,
+      name: "MD S Joy",
+      prof: "Founder & CEO",
+      ProfTop: "Founder & CEO",
+    },
+    {
+      img: ceoImg,
+      name: "MD S Joy",
+      prof: "Founder & CEO",
+      profTop: "Founder & CEO",
+    },
+  ]
+
   return (
-    <section className='py-45'>
+    <section className='py-4 sm:py-45 overflow-x-hidden'>
       <Title text={`Our Team Of experts`} className={`text-center`}/>
-      <P text={`Over many years of work, we have built a very successful history in our area of expertise.`} className={`mx-auto w-657 text-center mt-3 mb-60`}/>
+      <P text={`Over many years of work, we have built a very successful history in our area of expertise.`} className={`mx-auto px-3.5 sm:px-5 w-screen  text-center mt-3 mb-60`}/>
       <Container>
-        <Flex className={`flex-wrap justify-center gap-14`}>
-          <TeamMemberCard src={ceoImg} name={`MD S joy`} prof={`Founder & CEO`} proftop={`Founder & CEO`} />
+        <Flex className={`w-screen xl:w-full flex-wrap justify-center gap-14`}>
           
-          <TeamMemberCard src={ceoImg} name={`MD S joy`} prof={`Founder & CEO`} proftop={`Founder & CEO`} />
+          {
+            teamsArr.map((item) => (
+              <TeamMemberCard  src={item.img} name={item.name} prof={item.prof} proftop={item.profTop} />
+            ))
+          }
           
-          <TeamMemberCard src={ceoImg} name={`MD S joy`} prof={`Founder & CEO`} proftop={`Founder & CEO`} />
-          
-          <TeamMemberCard src={ceoImg} name={`MD S joy`} prof={`Founder & CEO`} proftop={`Founder & CEO`} />
-          
-          <TeamMemberCard src={ceoImg} name={`MD S joy`} prof={`Founder & CEO`} proftop={`Founder & CEO`} />
-          
-          <TeamMemberCard src={ceoImg} name={`MD S joy`} prof={`Founder & CEO`} proftop={`Founder & CEO`} />
-          
-          <TeamMemberCard src={ceoImg} name={`MD S joy`} prof={`Founder & CEO`} proftop={`Founder & CEO`} />
-
-
         </Flex>
-        <Flex className={`justify-center`}>
+        <Flex className={`w-screen xl:w-full justify-center`}>
           <Schedule onClick={() => setTimeout(() => {
             navigate("/team")
-          }, 150) } text={`View more`}  className={`mt-10 bg-seagreen border-2 border-white hover:border-light-aqua duration-200`} />         
+          }, 150) } text={`View more`}  className={`mt-3 sm:mt-10 bg-seagreen border-2 border-white hover:border-light-aqua duration-200`} />         
         </Flex>
       </Container>
     </section>
