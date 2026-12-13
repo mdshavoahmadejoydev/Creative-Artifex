@@ -32,7 +32,7 @@ const Faq = () => {
   ]
 
   return (
-    <section className='bg-faqbg py-6 xl:py-45 overflow-x-hidden sm:px-5 xl:px-37.5'>
+    <section className='bg-faqbg px-3.5 py-6 xl:py-45 overflow-x-hidden sm:px-5 xl:px-37.5'>
       <Title
         text={`Frequently asked question`}
         className={`text-center`}
