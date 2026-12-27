@@ -61,7 +61,7 @@ const Home = () => {
       <Teamexperts />
       <Faq />
       <TeamMember />
-      {/* <SubmitMsg /> */}
+      <SubmitMsg />
       {showScheduleBox && <ScheduleButton onScheduleClick={handleMeetingTime} showScheduleBox={showScheduleBox} setShowScheduleBox={setShowScheduleBox}/>}
     </>
   );

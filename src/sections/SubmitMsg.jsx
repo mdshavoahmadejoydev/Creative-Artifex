@@ -135,13 +135,13 @@ const SubmitMsg = () => {
   const [image, setImage] = useState([]);
 
   return (
-    <section className="bg-seagreen py-60">
+    <section className="bg-seagreen py-6 md:py-60 overflow-x-hidden">
       <Container className="">
-        <Flex className={`justify-between`}>
-          <div className="w-[57%] bg-white px-9 py-7 rounded-2xl">
+        <div className={`lg:flex justify-between`}>
+          <div className="w-screen lg:w-[57%] bg-white px-3.5 md:px-9 py-7 rounded-2xl">
             <SubmitP
               text={`Submit message`}
-              className={`text-3xl! font-bold!`}
+              className={`text-xl! md:text-3xl! font-bold!`}
             />
 
             <div className="mt-4">
@@ -178,11 +178,11 @@ const SubmitMsg = () => {
             </div>
 
             {/* phone number */}
-            <div className="mt-4">
+            <div className="mt-4 italic!">
               <SubmitP text={`Phone number`} requerment={false} />
 
               <div ref={countryDropdownRef} className="relative shrink-0 mt-2">
-                <div className="flex w-full items-center rounded-full border border-gray-300 px-4 py-1">
+                <div className="flex w-full items-center rounded-full border border-gray-300 px-2! md:px-4 -py-1 md:py-1">
                   {/* Country Selector */}
                   <div className="relative shrink-0">
                     <button
@@ -192,6 +192,7 @@ const SubmitMsg = () => {
                     >
                       <ReactCountryFlag
                         countryCode={selectedCountry.countryCode}
+                        className="hidden! md:inline-block!"
                         svg
                         style={{
                           width: "1.4em",
@@ -199,14 +200,14 @@ const SubmitMsg = () => {
                         }}
                       />
 
-                      <span className="text-black/70">
+                      <span className="text-sm md:text-base text-black/70">
                         {selectedCountry.name}
                       </span>
 
                       {showCountries ? (
-                        <MdKeyboardArrowUp className="text-2xl text-black/70" />
+                        <MdKeyboardArrowUp className="text-xl md:text-2xl text-black/70" />
                       ) : (
-                        <MdKeyboardArrowDown className="text-2xl text-black/70" />
+                        <MdKeyboardArrowDown className="text-xl md:text-2xl text-black/70" />
                       )}
                     </button>
 
@@ -220,15 +221,15 @@ const SubmitMsg = () => {
                               setSelectedCountry(country);
                               setShowCountries(false);
                             }}
-                            className="flex cursor-pointer items-center gap-3 px-4 py-2 text-base font-medium font-poppins hover:bg-gray-100"
+                            className="flex cursor-pointer items-center gap-0 md:gap-3 px-4 py-1 md:py-2 text-base font-medium font-poppins hover:bg-gray-100"
                           >
                             <span className="text-xl">{country.flag}</span>
 
-                            <span className="text-black/70">
+                            <span className="italic! text-black/70 text-sm md:text-base">
                               {country.name}
                             </span>
 
-                            <span className="ml-auto text-black/70">
+                            <span className="ml-auto text-black/70 italic! text-sm md:text-base">
                               {country.code}
                             </span>
                           </div>
@@ -238,7 +239,7 @@ const SubmitMsg = () => {
                   </div>
 
                   {/* Country Code */}
-                  <span className="ml-3 border-l-2 border-gray-300 pl-3 text-base font-medium font-poppins text-black/70">
+                  <span className="ml-0.5 md:ml-3 border-l-2 border-gray-300 pl-3 text-sm md:text-base font-medium font-poppins text-black/70">
                     {selectedCountry.code}
                   </span>
 
@@ -248,7 +249,7 @@ const SubmitMsg = () => {
                     value={phoneNumber}
                     type="tel"
                     placeholder="Enter your phone number"
-                    className="ml-3 w-full border-none bg-transparent py-1 text-base tracking-[2px] font-medium font-poppins outline-none text-black/90"
+                    className="ml-3 w-full italic! border-none bg-transparent py-1 text-sm md:text-base tracking-[2px] font-medium font-poppins outline-none text-black/90"
                   />
                 </div>
               </div>
@@ -266,7 +267,7 @@ const SubmitMsg = () => {
                     setSearch(e.target.value);
                     setShowOptions(true);
                   }}
-                  className={`w-full pr-10 text-base text-black/70 font-medium border border-gray-300 rounded-full outline-none font-poppins py-2 px-4 mt-2`}
+                  className={`w-full pr-10 text-sm md:text-base text-black/70 font-medium border border-gray-300 rounded-full outline-none font-poppins py-0.5 md:py-2 px-4 mt-2`}
                 />
 
                 <button
@@ -275,9 +276,9 @@ const SubmitMsg = () => {
                   className="absolute right-3 top-1/2 -translate-y-1/2 mt-1"
                 >
                   {showOptions ? (
-                    <MdKeyboardArrowUp className="text-2xl text-black/50 cursor-pointer" />
+                    <MdKeyboardArrowUp className="text-xl md:text-2xl text-black/50 cursor-pointer" />
                   ) : (
-                    <MdKeyboardArrowDown className="text-2xl text-black/50 cursor-pointer" />
+                    <MdKeyboardArrowDown className="text-xl md:text-2xl text-black/50 cursor-pointer" />
                   )}
                 </button>
 
@@ -306,7 +307,7 @@ const SubmitMsg = () => {
                               setSearch(option);
                               setShowOptions(false);
                             }}
-                            className="cursor-pointer px-4 py-3 text-base font-medium font-poppins hover:bg-gray-100"
+                            className="cursor-pointer px-4 py-1 md:py-3 text-base font-medium font-poppins hover:bg-gray-100"
                           >
                             <span className="text-black/50">{beforeMatch}</span>
                             <span className="text-black">{matchText}</span>
@@ -334,7 +335,7 @@ const SubmitMsg = () => {
                 requerment={false}
                 className={`inline-block`}
               />
-              <FaImage className="text-2xl inline-block text-black/90 mx-2" />
+              <FaImage className="text-base md:text-2xl inline-block text-black/90 mx-2" />
               <input
                 ref={fileInputRef}
                 type="file"
@@ -377,7 +378,7 @@ const SubmitMsg = () => {
                 type="text"
                 value={description}
                 placeholder="Write about your project"
-                className="w-full py-1 text-base font-medium border border-gray-300 rounded-2xl outline-none font-poppins italic h-32 px-4 mt-2"
+                className="w-full py-1 text-sm md:text-base font-medium border border-gray-300 rounded-2xl outline-none font-poppins italic h-32 px-4 mt-2"
               />
             </div>
 
@@ -398,22 +399,22 @@ const SubmitMsg = () => {
             </div>
           </div>
 
-          <div className="w-[40%] bg-white px-9 py-7 rounded-2xl">
+          <div className="w-screen lg:w-[40%] mt-0.5 lg:mt-0 bg-white px-3.5 md:px-9 py-7 rounded-2xl">
             <SubmitP
               text={`Feel free to Direct message or call to us.`}
-              className={`text-3xl! font-bold!`}
+              className={`text-base! md:text-3xl! font-bold!`}
             />
 
             {/* Phone */}
             <div className="flex items-center gap-3 my-6 text-black/70">
-              <MdAddCall className="text-2xl " />
+              <MdAddCall className="text-xl md:text-2xl " />
 
               <SubmitP text={`+8801602282313`} className={`text-black/70`} />
             </div>
 
             {/* Email */}
             <div className="flex items-center gap-3 mb-3 my-6 text-black/70">
-              <MdEmail className="text-2xl" />
+              <MdEmail className="text-xl md:text-2xl" />
 
               <SubmitP
                 text={`mdshavoahmadejoy@gmail.com`}
@@ -422,7 +423,7 @@ const SubmitMsg = () => {
             </div>
 
             <div className="flex items-center gap-3 mb-3 my-6 text-black/70">
-              <MdLocationOn className="text-3xl shrink-0 mt-1" />
+              <MdLocationOn className="text-xl md:text-3xl shrink-0 mt-1" />
 
               <SubmitP
                 text={`House #417, (4th Floor ) Borogram Chairmanbari Mor, Kamranggirchor Dhaka, Dhaka, Bangladesh, 1211 `}
@@ -430,7 +431,7 @@ const SubmitMsg = () => {
               />
             </div>
           </div>
-        </Flex>
+        </div>
       </Container>
     </section>
   );
