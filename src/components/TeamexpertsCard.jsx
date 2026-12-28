@@ -3,7 +3,7 @@ import Image from '../components/Image'
 
 const TeamexpertsCard = ({src, text, className}) => {
   return (
-    <div className={`w-350 bg-deep-green border-2 border-light-aqua rounded-2xl py-60 cursor-pointer 
+    <div className={`lg:w-350 bg-deep-green border-2 border-light-aqua rounded-2xl py-60 cursor-pointer 
     transition-all ease-out
     hover:-translate-y-3 hover:scale-105 duration-300 hover:shadow-[0px_0px_20px_2px_rgba(0,0,0,0.7)]`}>
       <Image src={src} className={`w-168 mx-auto`}/>

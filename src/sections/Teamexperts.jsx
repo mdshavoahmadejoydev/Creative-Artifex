@@ -19,7 +19,7 @@ const Teamexperts = () => {
   const [showTeamsex, setShowTeamsex] =  useState(true)
 
   return (
-    <section className={`hidden xl:block bg-white py-45 overflow-x-hidden`}>
+    <section className={`hidden lg:block bg-white py-45 overflow-x-hidden`}>
       <Title text={`Our Team Of experts`} className={`text-center`} />
       <P
         text={`Over many years of work, we have built a very successful history in our area of expertise.`}
@@ -28,7 +28,7 @@ const Teamexperts = () => {
 
       <Container>
         {showTeamsex ? (
-          <Flex className={`justify-between`}>
+          <Flex className={`lg:justify-around xl:justify-between`}>
             <TeamexpertsCard src={Img5} text={`High Quality Code`} />
             <TeamexpertsCard src={Img4} text={`Full Stack Teams`} />
             <TeamexpertsCard src={Img3} text={`Flexibility`} />
