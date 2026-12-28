@@ -220,7 +220,7 @@ const Header = ({}) => {
                   alt={`header logo`}
                 />
                 <Image
-                  className={`hidden xl:block h-55 shrink-0`}
+                  className={`hidden lg:block xl:block h-55 shrink-0`}
                   src={headerLogoTagline}
                 />
               </Flex>
@@ -229,7 +229,7 @@ const Header = ({}) => {
 
             {/* nav container start */}
             <Flex className="xl:w-3/4 justify-end items-center">
-              <nav className="hidden xl:block">
+              <nav className="hidden lg:block xl:block">
                 <ul className="flex gap-6">
                   <Link
                     to={"/"}
@@ -355,7 +355,7 @@ const Header = ({}) => {
 
               {/* 3link button for mobile device start*/}
 
-              <div className="xl:hidden ml-2 sm:ml-4 relative">
+              <div className="lg:hidden ml-2 sm:ml-4 relative">
                 <button
                   onClick={() => setShowMenu(!showMenu)}
                   className="relative w-8 h-8 flex items-center justify-center"

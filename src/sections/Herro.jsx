@@ -170,7 +170,7 @@ const Hero = ({onScheduleClick}) => {
 
   return (
     <section
-      className={`xl:h-186.75 p-0 w-screen xl:w-full bg-cover bg-center bg-no-repeat overflow-x-hidden xl:overflow-hidden`}
+      className={`lg:h-186.75 xl:h-186.75 p-0 w-screen lg:w-full xl:w-full bg-cover bg-center bg-no-repeat overflow-x-hidden xl:overflow-hidden`}
       style={{ backgroundImage: `url(${creativeHero})` }}
     >
       <div class="searchBox block lg:hidden xl:hidden mt-110 sm:mt-[150px] ">
@@ -253,7 +253,7 @@ const Hero = ({onScheduleClick}) => {
                   block: "start",
                 });
               }}
-              class="text-base mt-2 sm:mt-3 font-poppins font-bold px-5 sm:px-16 py-1.5 sm:py-2 text-white bg-blue-800 rounded-full border-2 border-cyan-400    hover:hover:border-red-500 duration-150 cursor-pointer"
+              class="text-base mt-2 sm:mt-3 font-poppins font-bold px-5 sm:px-16 py-1 sm:py-2 text-white bg-blue-800 rounded-full border-2 border-cyan-400    hover:hover:border-red-500 duration-150 cursor-pointer"
             >
               ORDER NOW
             </button>
@@ -262,15 +262,15 @@ const Hero = ({onScheduleClick}) => {
       </div>
 
       <Container className={`relative`}>
-        <div className="pt-6 sm:pt-10 xl:pt-40.25 px-3.5 xl:px-0 text-center xl:text-start  xl:px-0 w-screen xl:w-full">
-          <p className="font-roboto font-extrabold text-white text-4xl sm:text-5xl xl:text-70 leading-12 xl:leading-24">
+        <div className="pt-6 sm:pt-10 lg:pt-40.25 xl:pt-40.25 px-3.5 lg:px-0 xl:px-0 text-center lg:text-start xl:text-start   w-screen lg:w-full xl:w-full">
+          <p className="font-roboto font-extrabold text-white text-4xl sm:text-5xl lg:text-70 xl:text-70 leading-12 lg:leading-24 xl:leading-24">
             A Clean and Smart Solution{" "}
           </p>
-          <p className="font-roboto font-extrabold text-white text-4xl sm:text-5xl xl:text-70 leading-12 xl:leading-24 mt-1 sm:mt-2 xl:mt-0">
+          <p className="font-roboto font-extrabold text-white text-4xl sm:text-5xl lg:text-70 xl:text-70 leading-12 lg:leading-24 xl:leading-24 mt-1 sm:mt-2 lg:mt-0 xl:mt-0">
             Designed to <span className="text-74 grow-glow">Grow</span> Your
           </p>
           <p
-            className={`relative inline-block font-roboto font-extrabold mt-1 sm:mt-2 xl:mt-0 text-white text-5xl xl:text-[85px] tracking-[4px] xl:tracking-[8px] xl:leading-24 transition-all duration-500  after:content-[''] after:absolute after:top-1/2 after:-translate-y-1/2 after:-right-3 after:rounded-full
+            className={`relative inline-block font-roboto font-extrabold mt-1 sm:mt-2 lg:mt-0 xl:mt-0 text-white text-5xl  lg:text-[85px] xl:text-[85px] tracking-[4px] xl:tracking-[8px] lg:leading-24 xl:leading-24 transition-all duration-500  after:content-[''] after:absolute after:top-1/2 after:-translate-y-1/2 after:-right-3 after:rounded-full
           after:w-1 after:h-30 after:bg-white
           after:animate-[cursorBlink_0.6s_ease-in-out_infinite]
           `}
@@ -278,7 +278,7 @@ const Hero = ({onScheduleClick}) => {
             {displayText || "\u00A0"}
           </p>
         </div>
-        <div className="ml-4 xl:ml-23 mt-8 sm:mt-14 mb-5 xl:my-7">
+        <div className="ml-4 xl:ml-23 mt-8 sm:mt-14 mb-5 lg:my-7 xl:my-7">
           <button
             onClick={() => {
               document.getElementById("servidesSection")?.scrollIntoView({
@@ -286,7 +286,7 @@ const Hero = ({onScheduleClick}) => {
                 block: "start",
               });
             }}
-            className="px-30 font-poppins py-1 sm:py-1.5 xl:py-2  bg-Royal-Purple text-white italic font-extrabold border border-white rounded-full text-2xl xl:text-4xl cursor-pointer hover:border-red-500 duration-200"
+            className="px-30 font-poppins py-1 sm:py-1.5 lg:py-2 xl:py-2  bg-Royal-Purple text-white italic font-extrabold border border-white rounded-full text-2xl xl:text-4xl cursor-pointer hover:border-red-500 duration-200"
           >
             Hire Us
           </button>
@@ -300,20 +300,14 @@ const Hero = ({onScheduleClick}) => {
           />
         </div>
 
-        <p className="font-poppins font-medium text-base xl:text-2xl w-screen xl:w-826 text-center sm:text-start xl:text-start px-3.5 xl:px-0 pb-3 xl:pb-6 text-white/90">
+        <p className="font-poppins font-medium text-base lg:text-2xl xl:text-2xl w-screen lg:w-826 xl:w-826 text-center sm:text-start xl:text-start px-3.5 xl:px-0 pb-3 lg:pb-9 xl:pb-6 text-white/90">
           Creative provides creative and technology-driven services that help
           businesses grow through impactful design, powerful software, and
           engaging digital experiences.{" "}
         </p>
 
-        {/* <Image
-          src={Bennermen}
-          alt={`img`}
-          className={`block xl:hidden max-h-[708px] min-h-[400px] w-screen object-cover object-center `}
-        /> */}
 
-        {/* for desktop */}
-        <div class="searchBox hidden xl:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-2/8 ">
+        <div class="searchBox hidden lg:block xl:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-2/8 ">
           <div class="w-93.75">
             <div className="relative w-full mb-2">
               {/* Search Input */}
@@ -326,7 +320,7 @@ const Hero = ({onScheduleClick}) => {
                     setSearch(e.target.value);
                     setShowOptions(true);
                   }}
-                  className="w-4/5 bg-white pl-6 pr-2 py-2.5 rounded-l-full outline-none text-2xl font-poppins font-medium text-gray-700 placeholder:text-gray-700"
+                  className="w-4/5 bg-white pl-6 pr-2 py-1.5 rounded-l-full outline-none text-2xl font-poppins font-medium text-gray-700 placeholder:text-gray-700"
                 />
 
                 <FaSearch
@@ -406,7 +400,7 @@ const Hero = ({onScheduleClick}) => {
         <Image
           src={Bennermen}
           alt={`img`}
-          className={`hidden xl:block h-654 w-491 object-cover object-center absolute bottom-0 -right-1/10`}
+          className={`hidden lg:block xl:block h-654 w-491 object-cover object-center absolute bottom-0 -right-1/10`}
         />
       </Container>
     </section>

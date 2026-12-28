@@ -29,7 +29,7 @@ const WorkingWith = () => {
   ]
 
   return (
-    <section className='bg-pinkish py-3 sm:py-5 xl:py-6 overflow-x-hidden'>
+    <section className='bg-pinkish py-3 sm:py-5 lg:py-6 overflow-x-hidden'>
       <Flex className={`w-max animation-logo-scroll hover:[animation-play-state:paused]`}>
         {
           logoarr.map((item, index) => {
@@ -38,7 +38,7 @@ const WorkingWith = () => {
                 <Image
                   src={item}
                   alt={`company logo`}
-                  className={`h-6 sm:h-9 xl:h-12 object-cover object-center`}
+                  className={`h-6 sm:h-9 lg:h-12 object-cover object-center`}
                 />
               </div>
             );
@@ -51,7 +51,7 @@ const WorkingWith = () => {
                 <Image
                   src={item}
                   alt={`company logo`}
-                  className={`h-6 sm:h-9 xl:h-12 object-cover object-center`}
+                  className={`h-6 sm:h-9 lg:h-12 object-cover object-center`}
                 />
               </div>
             )

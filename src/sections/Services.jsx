@@ -87,8 +87,8 @@ const Services = () => {
   return (
     <section id='servidesSection' className='bg-soft-gray py-6 sm:py-10 xl:py-94 overflow-x-hidden  scroll-mt-20'>
       <Container>
-        <Title text={`Our Services`} className={`text-center  w-screen xl:w-full`} />
-        <P text={`From design to development, we craft digital  experiences that elevate your brand and drive real growth.`} className={`w-screen xl:w-591 text-center xl:mx-auto px-3.5 xl:px-0 mt-2 xl:mt-4 mb-5 xl:mb-55`} />
+        <Title text={`Our Services`} className={`text-center  w-screen lg:w-full`} />
+        <P text={`From design to development, we craft digital  experiences that elevate your brand and drive real growth.`} className={`w-screen lg:w-591 text-center lg:mx-auto px-3.5 xl:px-0 mt-2 xl:mt-4 mb-5 xl:mb-55`} />
 
         {/* services card */}
         <Flex className="flex-wrap w-screen xl:w-full justify-center gap-8 items-stretch">

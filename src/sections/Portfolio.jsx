@@ -65,7 +65,7 @@ const Portfolio = () => {
       />
       <P
         text={`Explore our portfolio to see the results of our creative thinking and design expertise. We help brands transform ideas into engaging digital experiences that drive growth and connection.`}
-        className={`w-screen xl:w-835 text-white/70 px-3.5 xl:px-0 xl:mx-auto text-center mt-2 xl:mt-6 mb-5 xl:mb-55`}
+        className={`w-screen lg:w-835 text-white/70 px-3.5 xl:px-0 lg:mx-auto text-center mt-2 xl:mt-6 mb-5 xl:mb-55`}
       />
       {/* protfolio img template */}
       <Flex

@@ -36,34 +36,34 @@ const Experieance = ({ onScheduleClick }) => {
 
 
   return (
-    <section className="bg-light-gray py-10 sm:py-16 xl:py-80 overflow-x-hidden">
+    <section className="bg-light-gray py-10 sm:py-16 lg:py-80 overflow-x-hidden">
       <Container className={``}>
-        <div className={`block w-screen xl:w-full xl:flex items-center`}>
+        <div className={`block w-screen lg:w-[1024px] mx-auto xl:w-full lg:flex items-center`}>
           {/* left part */}
-          <div className="w-[320px] sm:w-[640px] xl:w-1/2 relative mx-auto">
+          <div className="w-[320px] sm:w-[640px]  xl:w-1/2 relative mx-auto">
             <Image
               src={ExperienceImg}
               alt={`image`}
-              className={`h-[220px] sm:h-[400px]  xl:h-416 mx-auto`}
+              className={`h-[220px] sm:h-[400px]  lg:h-416 mx-auto`}
             />
-            <div class="absolute top-[80px] sm:top-[150px] xl:top-156 left-[54px] sm:left-[132px] xl:left-32">
-              <p class="text-sm sm:text-2xl xl:text-2xl font-['Poppins'] font-semibold text-white text-center">
+            <div class="absolute top-[80px] sm:top-[150px] lg:top-156 left-[54px] sm:left-[132px] lg:left-[70px] xl:left-32">
+              <p class="text-sm sm:text-2xl lg:text-2xl font-['Poppins'] font-semibold text-white text-center">
                 Project <br></br> Completed
               </p>
-              <p className="text-base sm:text-3xl xl:text-4xl font-['Poppins'] font-bold text-white text-center">
+              <p className="text-base sm:text-3xl lg:text-4xl font-['Poppins'] font-bold text-white text-center">
                 {Math.floor(count500)}+
               </p>
             </div>
-            <div class="absolute top-[38px] sm:top-[80px] xl:top-80 left-[177px]  sm:left-[353px] xl:left-360">
-              <p class="text-sm sm:text-2xl xl:text-2xl font-['Poppins'] font-semibold text-white text-center">
+            <div class="absolute top-[38px] sm:top-[80px] lg:top-80 left-[177px]  sm:left-[353px] lg:left-[290px] xl:left-360">
+              <p class="text-sm sm:text-2xl lg:text-2xl font-['Poppins'] font-semibold text-white text-center">
                 {" "}
                 Years Of <br></br> Experience{" "}
               </p>
-              <p className="text-base sm:text-3xl xl:text-4xl font-['Poppins'] font-bold text-white text-center">
+              <p className="text-base sm:text-3xl lg:text-4xl font-['Poppins'] font-bold text-white text-center">
                 {String(Math.floor(count4)).padStart(2, "0")}+
               </p>
             </div>
-            <div class="absolute top-[120px]  sm:top-[225px] xl:top-232 left-[177px]  sm:left-[353px] xl:left-360">
+            <div class="absolute top-[120px]  sm:top-[225px] lg:top-232 left-[177px]  sm:left-[353px] lg:left-[290px] xl:left-360">
               <p class="text-sm  sm:text-2xl xl:text-2xl font-['Poppins'] font-semibold text-white text-center">
                 Project <br></br> Completed
               </p>
@@ -74,13 +74,13 @@ const Experieance = ({ onScheduleClick }) => {
           </div>
 
           {/* Right part */}
-          <div className="w-full mx-auto mt-6 sm:mt-14 xl:mt-0 xl:w-1/2">
-            <Title text={`Inside Creative Artifex`} className={`text-center! xl:text-start!`}/>
+          <div className="w-full lg:w-1/2 mx-auto mt-6 sm:mt-14 lg:mt-0 ">
+            <Title text={`Inside Creative Artifex`} className={`text-center! lg:text-start!`}/>
             <P
               text={`Creative Artifex is a creative design and development agency  dedicated to empowering startups, individuals,  and businesses in their growth journeys. By combining strategic  thinking with innovative design and robust development.  thinking with innovative design and robust development.`}
-              className={`xl:w-560 mt-3 px-3.5 xl:px-0 xl:mt-15 xl:ml-21 mb-29 text-center xl:text-start`}
+              className={`lg:w-560 mt-3 px-3.5 lg:px-0 lg:mt-15 lg:ml-21 mb-29 text-center lg:text-start`}
             />
-            <div className='flex justify-center xl:justify-start'>
+            <div className='flex justify-center lg:justify-start'>
               <Schedule
               onClick={onScheduleClick}
               text={`Schedule A Meeting`}

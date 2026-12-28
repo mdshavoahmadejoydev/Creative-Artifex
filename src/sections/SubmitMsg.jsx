@@ -182,7 +182,7 @@ const SubmitMsg = () => {
               <SubmitP text={`Phone number`} requerment={false} />
 
               <div ref={countryDropdownRef} className="relative shrink-0 mt-2">
-                <div className="flex w-full items-center rounded-full border border-gray-300 px-2! md:px-4 -py-1 md:py-1">
+                <div className="flex w-full items-center rounded-full border border-gray-300 px-2! md:px-4 py-0.5 sm:py-1 md:py-1">
                   {/* Country Selector */}
                   <div className="relative shrink-0">
                     <button
@@ -267,7 +267,7 @@ const SubmitMsg = () => {
                     setSearch(e.target.value);
                     setShowOptions(true);
                   }}
-                  className={`w-full pr-10 text-sm md:text-base text-black/70 font-medium border border-gray-300 rounded-full outline-none font-poppins py-0.5 md:py-2 px-4 mt-2`}
+                  className={`w-full pr-10 text-sm md:text-base text-black/70 font-medium border border-gray-300 rounded-full outline-none font-poppins py-1.5 sm:py-2 md:py-2 px-4 mt-2`}
                 />
 
                 <button
