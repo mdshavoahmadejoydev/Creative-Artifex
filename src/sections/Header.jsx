@@ -196,6 +196,23 @@ const Header = ({}) => {
   };
   // mobile menubox slide state
 
+
+  const [showScroll, setShowScroll] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const scrollTop = window.scrollY;
+      const totalHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+      setShowScroll(scrollTop >= totalHeight * 0.25);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   return (
     <header className="">
       <div
@@ -210,7 +227,9 @@ const Header = ({}) => {
       }`}
       >
         <Container className={`relative `}>
-          <Flex className={`justify-between w-screen px-3.5 xl:px-0 xl:w-full`}>
+          <Flex
+            className={`justify-between w-screen px-3.5 lg:px-0 xl:px-0 lg:w-full xl:w-full`}
+          >
             {/* logo container start */}
             <Link to={"/"} className="xl:w-1/4 ">
               <Flex className="gap-3 items-center cursor-pointer">
@@ -425,7 +444,6 @@ const Header = ({}) => {
                         }`}
                       >
                         <ul className="flex flex-col gap-3 pl-4 border-l border-white/20 ml-2">
-
                           {/* Graphic & Multimedia */}
                           <div>
                             <div
@@ -680,7 +698,6 @@ const Header = ({}) => {
               </div>
 
               {/* 3link button for mobile device end*/}
-
             </Flex>
             {/* nav container end */}
           </Flex>
@@ -887,7 +904,8 @@ const Header = ({}) => {
         </Container>
 
         <LiveMessage />
-        <PageScrollUp />
+
+        {showScroll && <PageScrollUp />}
       </div>
     </header>
   );

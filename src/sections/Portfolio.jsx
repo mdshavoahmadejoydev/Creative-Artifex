@@ -58,7 +58,7 @@ const Portfolio = () => {
   ];
 
   return (
-    <section className="bg-deep-blue py-4 xl:py-55 overflow-x-hidden">
+    <section className="bg-deep-blue py-4 lg:py-55 overflow-x-hidden">
       <Title
         text={`Our Portfolio Projects`}
         className={`text-white text-center`}

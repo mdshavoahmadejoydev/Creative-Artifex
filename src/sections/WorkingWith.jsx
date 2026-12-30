@@ -38,7 +38,7 @@ const WorkingWith = () => {
                 <Image
                   src={item}
                   alt={`company logo`}
-                  className={`h-6 sm:h-9 lg:h-12 object-cover object-center`}
+                  className={`h-6 sm:h-9 lg:h-9.5 xl:h-12 object-cover object-center`}
                 />
               </div>
             );
@@ -51,7 +51,7 @@ const WorkingWith = () => {
                 <Image
                   src={item}
                   alt={`company logo`}
-                  className={`h-6 sm:h-9 lg:h-12 object-cover object-center`}
+                  className={`h-6 sm:h-9 lg:h-9.5 xl:h-12 object-cover object-center`}
                 />
               </div>
             )

@@ -86,7 +86,7 @@ const Footer = () => {
             />
           </div>
 
-          <div className="sm:flex  w-1/2 px-3.5 lg:px-0 mt-21">
+          <div className="sm:flex sm:justify-between sm:w-full lg:w-1/2 px-3.5 lg:px-0 mt-21">
             <div className="w-3/5">
               <FooterTitle className={`mb-2 md:mb-30`} text={`Servives`} />
               <Flex className={`w-300 gap-1 flex-col`}>

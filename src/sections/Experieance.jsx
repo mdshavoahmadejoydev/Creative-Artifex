@@ -38,36 +38,36 @@ const Experieance = ({ onScheduleClick }) => {
   return (
     <section className="bg-light-gray py-10 sm:py-16 lg:py-80 overflow-x-hidden">
       <Container className={``}>
-        <div className={`block w-screen lg:w-[1024px] mx-auto xl:w-full lg:flex items-center`}>
+        <div className={`block w-screen lg:w-[1024px] mx-auto xl:w-full lg:flex lg:justify-between items-center`}>
           {/* left part */}
           <div className="w-[320px] sm:w-[640px]  xl:w-1/2 relative mx-auto">
             <Image
               src={ExperienceImg}
               alt={`image`}
-              className={`h-[220px] sm:h-[400px]  lg:h-416 mx-auto`}
+              className={`h-[220px] sm:h-[400px] lg:h-[350px] xl:h-416 mx-auto`}
             />
-            <div class="absolute top-[80px] sm:top-[150px] lg:top-156 left-[54px] sm:left-[132px] lg:left-[70px] xl:left-32">
-              <p class="text-sm sm:text-2xl lg:text-2xl font-['Poppins'] font-semibold text-white text-center">
+            <div class="absolute top-[80px] sm:top-[150px] lg:top-[131px] xl:top-156 left-[54px] sm:left-[132px] lg:left-[93px] xl:left-[94px">
+              <p class="text-sm sm:text-2xl lg:text-xl xl:text-2xl font-['Poppins'] font-semibold text-white text-center">
                 Project <br></br> Completed
               </p>
-              <p className="text-base sm:text-3xl lg:text-4xl font-['Poppins'] font-bold text-white text-center">
+              <p className="text-base sm:text-3xl lg:text-3xl xl:text-4xl font-['Poppins'] font-bold text-white text-center">
                 {Math.floor(count500)}+
               </p>
             </div>
-            <div class="absolute top-[38px] sm:top-[80px] lg:top-80 left-[177px]  sm:left-[353px] lg:left-[290px] xl:left-360">
-              <p class="text-sm sm:text-2xl lg:text-2xl font-['Poppins'] font-semibold text-white text-center">
+            <div class="absolute top-[38px] sm:top-[80px] lg:top-[67px] xl:top-80 left-[177px]  sm:left-[353px] lg:left-[290px] xl:left-[322px]">
+              <p class="text-sm sm:text-2xl lg:text-xl xl:text-2xl font-['Poppins'] font-semibold text-white text-center">
                 {" "}
                 Years Of <br></br> Experience{" "}
               </p>
-              <p className="text-base sm:text-3xl lg:text-4xl font-['Poppins'] font-bold text-white text-center">
+              <p className="text-base sm:text-3xl lg:text-3xl xl:text-4xl font-['Poppins'] font-bold text-white text-center">
                 {String(Math.floor(count4)).padStart(2, "0")}+
               </p>
             </div>
-            <div class="absolute top-[120px]  sm:top-[225px] lg:top-232 left-[177px]  sm:left-[353px] lg:left-[290px] xl:left-360">
-              <p class="text-sm  sm:text-2xl xl:text-2xl font-['Poppins'] font-semibold text-white text-center">
+            <div class="absolute top-[120px]  sm:top-[225px] lg:top-[193px] xl:top-232 left-[177px]  sm:left-[353px] lg:left-[290px] xl:left-[322px]">
+              <p class="text-sm  sm:text-2xl lg:text-xl xl:text-2xl font-['Poppins'] font-semibold text-white text-center">
                 Project <br></br> Completed
               </p>
-              <p className="text-base sm:text-3xl xl:text-4xl font-['Poppins'] font-bold text-white text-center">
+              <p className="text-base sm:text-3xl lg:text-3xl xl:text-4xl font-['Poppins'] font-bold text-white text-center">
                 {Math.floor(count400)}+
               </p>
             </div>

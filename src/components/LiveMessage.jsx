@@ -23,10 +23,10 @@ const LiveMessage = () => {
   }, []);
 
   return (
-    <div className="fixed bottom-6 right-6 z-50">
+    <div className="fixed bottom-3 lg:bottom-6 -right-[28px] lg:right-6 z-50">
       {/* Messenger & WhatsApp */}
       <div
-        className={`absolute bottom-19.25 right-10 flex flex-col gap-2
+        className={`absolute bottom-[50px] lg:bottom-19.25 right-[39px] lg:right-10 flex flex-col gap-2
         transition-all duration-500 ease-out
         ${
           showMessages
@@ -39,7 +39,7 @@ const LiveMessage = () => {
           target="_blank"
           rel="noreferrer"
         >
-          <div className="w-14 h-14">
+          <div className="w-8 sm:w-10 lg:w-14 h-8 sm:h-10 lg:h-14">
             <Image
               src={messenger}
               alt="Messenger"
@@ -49,7 +49,7 @@ const LiveMessage = () => {
         </a>
 
         <a href="https://wa.me/8801602282313" target="_blank" rel="noreferrer">
-          <div className="w-14 h-14">
+          <div className="w-8 sm:w-10 lg:w-14 h-8 sm:h-10 lg:h-14">
             <Image
               src={whatsapp}
               alt="WhatsApp"
@@ -67,7 +67,7 @@ const LiveMessage = () => {
         aria-expanded={showMessages}
         className="mr-9"
       >
-        <div className="relative w-14 h-14">
+        <div className="relative w-8 sm:w-10 lg:w-14 h-8 sm:h-10 lg:h-14">
           {/* Message Icon */}
           <Image
             src={LiveMesenger}

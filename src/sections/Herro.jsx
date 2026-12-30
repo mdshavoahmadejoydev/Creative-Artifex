@@ -170,9 +170,10 @@ const Hero = ({onScheduleClick}) => {
 
   return (
     <section
-      className={`lg:h-186.75 xl:h-186.75 p-0 w-screen lg:w-full xl:w-full bg-cover bg-center bg-no-repeat overflow-x-hidden xl:overflow-hidden`}
+      className={` xl:h-186.75 p-0 w-screen lg:w-full xl:w-full bg-cover bg-center bg-no-repeat overflow-x-hidden xl:overflow-hidden`}
       style={{ backgroundImage: `url(${creativeHero})` }}
     >
+      {/* for mobile responsive start */}
       <div class="searchBox block lg:hidden xl:hidden mt-110 sm:mt-[150px] ">
         <div class="w-93.75">
           <div className="relative w-screen">
@@ -260,6 +261,8 @@ const Hero = ({onScheduleClick}) => {
           </div>
         </div>
       </div>
+      
+      {/* for mobile responsive end */}
 
       <Container className={`relative`}>
         <div className="pt-6 sm:pt-10 lg:pt-40.25 xl:pt-40.25 px-3.5 lg:px-0 xl:px-0 text-center lg:text-start xl:text-start   w-screen lg:w-full xl:w-full">
@@ -300,15 +303,15 @@ const Hero = ({onScheduleClick}) => {
           />
         </div>
 
-        <p className="font-poppins font-medium text-base lg:text-2xl xl:text-2xl w-screen lg:w-826 xl:w-826 text-center sm:text-start xl:text-start px-3.5 xl:px-0 pb-3 lg:pb-9 xl:pb-6 text-white/90">
+        <p className="font-poppins font-medium text-base lg:text-xl xl:text-2xl w-screen lg:w-826 xl:w-826 text-center sm:text-start xl:text-start px-3.5 xl:px-0 pb-3 lg:pb-6 xl:pb-6 text-white/90">
           Creative provides creative and technology-driven services that help
           businesses grow through impactful design, powerful software, and
           engaging digital experiences.{" "}
         </p>
 
 
-        <div class="searchBox hidden lg:block xl:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-2/8 ">
-          <div class="w-93.75">
+        <div class="searchBox hidden lg:block xl:block absolute left-1/2 top-[53%] -translate-x-1/2 -translate-y-2/8 ">
+          <div class="lg:w-84 xl:w-93.75">
             <div className="relative w-full mb-2">
               {/* Search Input */}
               <div className="w-full flex">
@@ -320,12 +323,12 @@ const Hero = ({onScheduleClick}) => {
                     setSearch(e.target.value);
                     setShowOptions(true);
                   }}
-                  className="w-4/5 bg-white pl-6 pr-2 py-1.5 rounded-l-full outline-none text-2xl font-poppins font-medium text-gray-700 placeholder:text-gray-700"
+                  className="w-4/5 bg-white pl-6 pr-2 py-1.5 rounded-l-full outline-none lg:text-xl xl:text-2xl font-poppins font-medium text-gray-700 placeholder:text-gray-700"
                 />
 
                 <FaSearch
                   onClick={serchFindItem}
-                  className="w-1/5 text-2xl text-gray-600 bg-white py-3.5 box-content rounded-r-full flex items-center justify-center hover:text-red-500 duration-150 cursor-pointer"
+                  className="w-1/5 lg:text-xl xl:text-2xl text-gray-600 bg-white py-3.5 box-content rounded-r-full flex items-center justify-center hover:text-red-500 duration-150 cursor-pointer"
                 />
               </div>
 
@@ -389,7 +392,7 @@ const Hero = ({onScheduleClick}) => {
                     block: "start",
                   });
                 }}
-                class="text-2xl font-poppins font-bold px-9 py-1 text-white bg-blue-800 rounded-full border-2 border-cyan-400    hover:hover:border-red-500 duration-150 cursor-pointer"
+                class="lg:text-xl xl:text-2xl font-poppins font-bold px-9 py-1 text-white bg-blue-800 rounded-full border-2 border-cyan-400    hover:hover:border-red-500 duration-150 cursor-pointer"
               >
                 ORDER NOW
               </button>
