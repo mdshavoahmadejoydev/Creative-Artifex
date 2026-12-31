@@ -67,7 +67,7 @@ const LiveMessage = () => {
         aria-expanded={showMessages}
         className="mr-9"
       >
-        <div className="relative w-13 sm:w-12 lg:w-14 h-13 sm:h-12 lg:h-14">
+        <div className="relative w-14 h-14">
           {/* Message Icon */}
           <Image
             src={LiveMesenger}
