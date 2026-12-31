@@ -23,7 +23,7 @@ const LiveMessage = () => {
   }, []);
 
   return (
-    <div className="fixed bottom-3 lg:bottom-6 -right-[17px] lg:right-6 z-50">
+    <div className="fixed bottom-6 lg:bottom-6 -right-[17px] lg:right-6 z-50">
       {/* Messenger & WhatsApp */}
       <div
         className={`absolute bottom-[56px] lg:bottom-19.25 right-[37px] lg:right-10 flex flex-col gap-2
