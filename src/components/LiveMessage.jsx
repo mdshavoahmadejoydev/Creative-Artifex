@@ -26,7 +26,7 @@ const LiveMessage = () => {
     <div className="fixed bottom-6 lg:bottom-6 -right-[17px] lg:right-6 z-50">
       {/* Messenger & WhatsApp */}
       <div
-        className={`absolute bottom-[70px] lg:bottom-19.25 right-[37px] lg:right-10 flex flex-col gap-2
+        className={`absolute bottom-[72px] lg:bottom-19.25 right-[37px] lg:right-10 flex flex-col gap-2
         transition-all duration-500 ease-out
         ${
           showMessages

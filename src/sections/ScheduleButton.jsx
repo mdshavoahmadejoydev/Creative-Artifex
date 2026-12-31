@@ -98,16 +98,16 @@ const ScheduleButton = ({
 
   return (
     <section
-      className={` fixed inset-0 z-50 flex ${showScheduletemplate && "hidden"}  items-center justify-center bg-black/70 p-4`}
+      className={` fixed inset-0 z-50 flex ${showScheduletemplate && "hidden"}  items-center justify-center bg-black/70 lg:p-4`}
     >
-      <Flex className="w-[90vw] xl:w-full max-w-4xl xl:max-h-[90vh] overflow-y-auto rounded-2xl mt-10 bg-white">
-        <div className="relative w-full bg-white px-9 py-5 rounded-2xl">
+      <Flex className="w-[100vw] xl:w-full max-w-4xl xl:max-h-[90vh] overflow-y-auto rounded-2xl mt-10 bg-white">
+        <div className="relative w-full bg-white px-4 lg:px-9 py-3 lg:py-5 rounded-2xl">
           <IoClose
             onClick={onScheduleClick}
-            className="absolute top-2 right-4 cursor-pointer text-4xl text-red-500!"
+            className="absolute top-2 right-4 cursor-pointer text-3xl lg:text-4xl text-black/70 hover:text-red-500!"
           />
           {/* Submit Message Form */}
-          <SubmitP text="Submit message" className="text-xl xl:text-2xl! font-bold!" />
+          <SubmitP text="Submit message" className="text-base! xl:text-2xl! font-bold!" />
 
           <div className={`block xl:flex justify-between gap-8 mt-1 `}>
             {/* Name */}
@@ -115,7 +115,7 @@ const ScheduleButton = ({
               <SubmitP
                 text="Your Name"
                 requerment={true}
-                className={`text-base!`}
+                className={`lg:text-base!`}
               />
 
               <Input
@@ -133,7 +133,7 @@ const ScheduleButton = ({
               <SubmitP
                 text="Email Address"
                 requerment={true}
-                className={`text-base!`}
+                className={`lg:text-base!`}
               />
 
               <Input
@@ -158,11 +158,11 @@ const ScheduleButton = ({
               <SubmitP
                 text="Phone number"
                 requerment={false}
-                className={`text-base!`}
+                className={`lg:text-base!`}
               />
 
-              <div className="relative mt-2">
-                <div className="flex w-full items-center rounded-md border-2 border-gray-300 px-4 py-0">
+              <div className="relative lg:mt-2">
+                <div className="flex w-full items-center rounded-md border-2 border-gray-300 px-1.5 lg:px-4 py-0">
                   {/* Country Selector */}
                   <div className="relative shrink-0">
                     <button
@@ -248,9 +248,9 @@ const ScheduleButton = ({
               <SubmitP
                 text="Set Your Meeting Date and Time"
                 requerment={true}
-                className={`mt-1 text-base!`}
+                className={`lg:mt-1 mt-2 lg:text-base!`}
               />
-              <Flex className={`justify-start items-center gap-2`}>
+              <div className={`lg:flex justify-start items-center gap-2`}>
                 <input
                   onChange={(e) => {
                     setDate(e.target.value);
@@ -332,7 +332,7 @@ const ScheduleButton = ({
                     )}
                   </div>
                 </Flex>
-              </Flex>
+              </div>
             </div>
           </div>
 
@@ -344,7 +344,7 @@ const ScheduleButton = ({
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               placeholder="Write about your project"
-              className="mt-2 h-32 w-[100vw] xl:w-full rounded-2xl border-2 border-gray-300 px-4 py-2 text-base font-medium font-poppins italic outline-none"
+              className="lg:mt-2 min-h-16 max-h-32 w-[100%] xl:w-full rounded-md border-2 border-gray-300 lg:px-4 px-1.5 lg:py-2 text-sm lg:text-base font-medium font-poppins italic outline-none"
             />
           </div>
 
@@ -354,7 +354,7 @@ const ScheduleButton = ({
               onClick={onScheduleClickBtn}
               hover={true}
               text="submit here"
-              className="mt-3 text-xl! bg-seagreen hover:shadow-standard-shadow"
+              className="mt-3 bg-seagreen hover:shadow-standard-shadow"
             />
           </div>
         </div>
