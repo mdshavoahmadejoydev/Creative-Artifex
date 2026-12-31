@@ -23,7 +23,7 @@ const Reviews = () => {
 
         <P
           text={`See what our customers have to say about their experience with us.`}
-          className={`text-white w-2xl text-center mx-auto pb-20`}
+          className={`text-white w-screen md:w-full w-2xl text-center mx-auto pb-20`}
         />
       </div>
 

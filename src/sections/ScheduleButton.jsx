@@ -98,7 +98,7 @@ const ScheduleButton = ({
 
   return (
     <section
-      className={` fixed inset-0 z-50 flex ${showScheduletemplate && "hidden"}  items-center justify-center bg-black/70 lg:p-4`}
+      className={` fixed inset-0 z-50 flex ${showScheduletemplate && "hidden"}  items-center justify-center bg-black/70 sm:p-4`}
     >
       <Flex className="w-[100vw] xl:w-full max-w-4xl xl:max-h-[90vh] overflow-y-auto rounded-2xl mt-10 bg-white">
         <div className="relative w-full bg-white px-4 lg:px-9 py-3 lg:py-5 rounded-2xl">
@@ -250,7 +250,7 @@ const ScheduleButton = ({
                 requerment={true}
                 className={`lg:mt-1 mt-2 lg:text-base!`}
               />
-              <div className={`lg:flex justify-start items-center gap-2`}>
+              <div className={`sm:flex justify-start items-center gap-2`}>
                 <input
                   onChange={(e) => {
                     setDate(e.target.value);
@@ -344,7 +344,7 @@ const ScheduleButton = ({
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               placeholder="Write about your project"
-              className="lg:mt-2 min-h-16 max-h-32 w-[100%] xl:w-full rounded-md border-2 border-gray-300 lg:px-4 px-1.5 lg:py-2 text-sm lg:text-base font-medium font-poppins italic outline-none"
+              className="lg:mt-2 min-h-16 max-h-32 w-[100%] sm:w-full rounded-md border-2 border-gray-300 lg:px-4 px-1.5 lg:py-2 text-sm lg:text-base font-medium font-poppins italic outline-none"
             />
           </div>
 
